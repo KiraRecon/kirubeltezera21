@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Cybersecurity researcher portfolio" />
+    <title>PORT | Cybersecurity Researcher</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Orbitron:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="port.css" />
+  </head>
+
+  <body>
+    <div id="loader">
+      <h1>PORT<span>.</span></h1>
+      <p>INITIALIZING SYSTEM...</p>
+    </div>
+
+    <div id="progress"></div>
+    <canvas id="particles"></canvas>
+
+    <header>
+      <nav class="container">
+        <a href="#home" class="logo">CYBERSECURITY<span>.</span></a>
+
+        <button class="menu-btn" id="menuBtn">☰</button>
+
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#achievements">Achievements</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <!-- HERO -->
+
+      <section class="hero" id="home">
+        <div class="container hero-content">
+          <div class="hero-text reveal">
+            <div class="eyebrow">
+              <span class="status-dot"></span>
+              CYBERSECURITY RESEARCHER
+            </div>
+
+            <h1>
+              Securing the<br />
+              <span>Digital World.</span>
+            </h1>
+
+            <p>
+              I'm an aspiring bug bounty hunter passionate about web application
+              security, vulnerability research and responsible disclosure.
+            </p>
+
+            <h3 class="typing" id="typingText"></h3>
+
+            <div class="buttons">
+              <a href="#projects" class="btn primary">Explore My Work ↗</a>
+              <a href="#contact" class="btn secondary">Contact Me</a>
+            </div>
+
+            <div class="social-links">
+              <a
+                href="https://github.com/kirubeltezera21-dotcom/kirubeltezera21-dotcom"
+                target="_blank"
+                >GitHub ↗</a
+              >
+              <a
+                href="https://www.linkedin.com/in/kirubel-tezera-493941380/"
+                target="_blank"
+                >LinkedIn ↗</a
+              >
+            </div>
+          </div>
+
+          <div class="profile-area reveal">
+            <div class="profile-glow"></div>
+            <div class="profile-frame">
+              <img
+                src="Red Dragon Hacker Under Moonlit Pagoda.png"
+                alt="My profile photograph"
+                onerror="
+                  this.src =
+                    'https://placehold.co/400x400/151515/ff3030?text=YOUR+PHOTO'
+                "
+              />
+            </div>
+            <div class="profile-tag">ETHICAL HACKER</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+
+      <section id="about">
+        <div class="container reveal">
+          <div class="section-heading">
+            <span>01 / INTRODUCTION</span>
+            <h2>ABOUT <b>ME</b></h2>
+          </div>
+
+          <div class="about-text">
+            <p>
+              I am an aspiring cybersecurity researcher focused on web
+              application security and vulnerability discovery.
+            </p>
+
+            <p>
+              My interests include Stored XSS, IDOR, API security,
+              authentication and access control.
+            </p>
+
+            <p>
+              I improve my skills through practical labs, authorized security
+              testing and responsible disclosure. My goal is to become a
+              professional bug bounty hunter.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SKILLS -->
+
+      <section id="skills">
+        <div class="container reveal">
+          <div class="section-heading">
+            <span>02 / EXPERTISE</span>
+            <h2>MY <b>SKILLS</b></h2>
+          </div>
+
+          <div class="grid">
+            <div class="card">
+              <span class="card-number">01</span>
+              <h3>Web Security</h3>
+              <p>Stored XSS, reflected XSS and access control testing.</p>
+            </div>
+
+            <div class="card">
+              <span class="card-number">02</span>
+              <h3>IDOR / BOLA</h3>
+              <p>Object-level authorization and access control research.</p>
+            </div>
+
+            <div class="card">
+              <span class="card-number">03</span>
+              <h3>API Security</h3>
+              <p>API endpoints, authentication and authorization.</p>
+            </div>
+
+            <div class="card">
+              <span class="card-number">04</span>
+              <h3>Web Testing</h3>
+              <p>HTTP requests, responses and application analysis.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TOOLS -->
+
+      <section id="tools">
+        <div class="container reveal">
+          <div class="section-heading">
+            <span>03 / TECHNOLOGY</span>
+            <h2>MY <b>TOOLKIT</b></h2>
+          </div>
+
+          <div class="tools">
+            <span>Burp Suite</span>
+            <span>Kali Linux</span>
+            <span>Firefox</span>
+            <span>Python</span>
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>VS Code</span>
+            <span>GitHub</span>
+            <span>PortSwigger Academy</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+
+      <section id="projects">
+        <div class="container reveal">
+          <div class="section-heading">
+            <span>04 / RESEARCH</span>
+            <h2>MY <b>PROJECTS</b></h2>
+          </div>
+
+          <div class="grid">
+            <div class="card project-card">
+              <span class="project-label">WEB SECURITY</span>
+              <h3>Stored XSS Research</h3>
+              <p>
+                My first reported Stored XSS finding. Documenting the discovery
+                and responsible disclosure.
+              </p>
+              <a href="YOUR_WRITEUP_LINK">View Writeup ↗</a>
+            </div>
+
+            <div class="card project-card">
+              <span class="project-label">ACCESS CONTROL</span>
+              <h3>IDOR Research</h3>
+              <p>
+                Practical learning about insecure direct object references and
+                authorization.
+              </p>
+              <a href="YOUR_WRITEUP_LINK">View Writeup ↗</a>
+            </div>
+
+            <div class="card project-card">
+              <span class="project-label">API SECURITY</span>
+              <h3>API Security Research</h3>
+              <p>Exploring API endpoints, BOLA and authentication security.</p>
+              <a href="YOUR_WRITEUP_LINK">View Writeup ↗</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ACHIEVEMENTS -->
+
+      <section id="achievements">
+        <div class="container reveal">
+          <div class="section-heading">
+            <span>05 / MILESTONES</span>
+            <h2>MY <b>ACHIEVEMENTS</b></h2>
+          </div>
+
+          <div class="timeline">
+            <div class="timeline-item">
+              <small>FIRST SECURITY REPORT</small>
+              <h3>Discovered Stored XSS</h3>
+              <p>
+                Identified and reported a potential Stored XSS vulnerability on
+                my school website. Received acknowledgment from the website
+                team.
+              </p>
+            </div>
+
+            <div class="timeline-item">
+              <small>CONTINUOUS LEARNING</small>
+              <h3>Web Security Research</h3>
+              <p>
+                Practicing web security through Burp Suite and PortSwigger
+                Academy.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+
+      <section id="contact">
+        <div class="container reveal">
+          <div class="section-heading">
+            <span>06 / CONNECT</span>
+            <h2>LET'S <b>CONNECT</b></h2>
+          </div>
+
+          <div class="contact-box">
+            <h2>Let's make the web safer.</h2>
+            <p>Follow my cybersecurity journey and research.</p>
+
+            <div class="social-links">
+              <a
+                href="https://github.com/kirubeltezera21-dotcom/kirubeltezera21-dotcom"
+                >GitHub ↗</a
+              >
+              <a href="https://www.linkedin.com/in/kirubel-tezera-493941380/"
+                >LinkedIn ↗</a
+              >
+              <a
+                href="https://mail.google.com/mail/?view=cm&fs=1&to=kirubeltezera21@gmail.com"
+                target="_blank"
+              >
+                Send Me an Email
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <button id="topBtn" aria-label="Back to top">↑</button>
+
+    <footer>© 2026 PORT. | Cybersecurity Research Portfolio</footer>
+
+    <script src="port.js"></script>
+  </body>
+</html>
